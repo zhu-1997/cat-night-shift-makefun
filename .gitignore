@@ -1,0 +1,8 @@
+# local make.fun kit and tooling (not part of the entry)
+.tools/
+.kit-download/
+
+# local render previews and caches
+art/preview/
+__pycache__/
+*.pyc
